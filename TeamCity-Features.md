@@ -14,18 +14,12 @@
     sudo cp teamcity.github.zip /usr//local/java/TeamCity/.BuildServer/plugins
     sudo systemctl restart teamcity
 
-### Build Dependencies
-
-[this](https://blog.jetbrains.com/teamcity/2012/04/teamcity-build-dependencies-2)
-
 ### Automatic Merge
 
-See [this](https://confluence.jetbrains.com/display/TCD10/Automatic+Merge).
+Branch specification
 
-### Build Chain
+   +:refs/(pull/*)/head
 
-See [this](https://confluence.jetbrains.com/display/TCD10/Build+Chain)
+Build Feature, Automatic Merge, Watch builds in branches:
 
-### Tagging builds
-
-See [this](https://confluence.jetbrains.com/display/TCD10/VCS+Labeling)
+   +:pull/*
