@@ -46,18 +46,5 @@
 
 http://52.214.125.98:8111
 
-#### Install GitHub Plugin
+Continue with installation of various [feature plugins](TeamCity-Features).
 
-See link:index.html[Building Pull Requests]
-
-    wget http://teamcity.jetbrains.com/guestAuth/repository/download/bt398/lastest.lastSuccessful/teamcity.github.zip
-    sudo cp teamcity.github.zip /usr//local/java/TeamCity/.BuildServer/plugins
-    sudo systemctl restart teamcity
-
-#### Install Webhooks Plugin
-
-See [GitHub Webhooks](TeamCity-Features#github-web-hooks)
-
-    wget https://teamcity.jetbrains.com/guestAuth/repository/download/TeamCityPluginsByJetBrains_TeamcityCommitHooks_Build/.lastPinned/teamcity-commit-hooks.zip
-    sudo cp teamcity-commit-hooks.zip /usr//local/java/TeamCity/.BuildServer/plugins
-    sudo systemctl restart teamcity
