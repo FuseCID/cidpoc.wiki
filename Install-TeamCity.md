@@ -61,11 +61,3 @@ See link:index.html[GitHub Webhooks]
     wget https://teamcity.jetbrains.com/guestAuth/repository/download/TeamCityPluginsByJetBrains_TeamcityCommitHooks_Build/.lastPinned/teamcity-commit-hooks.zip
     sudo cp teamcity-commit-hooks.zip /usr//local/java/TeamCity/.BuildServer/plugins
     sudo systemctl restart teamcity
-
-#### Install VCS Labeling Pluging
-
-[options="nowrap"]
-    wget http://teamcity.jetbrains.com/guestAuth/repository/download/bt398/lastest.lastSuccessful/teamcity.github.zip
-    sudo cp teamcity.github.zip /usr//local/java/TeamCity/.BuildServer/plugins
-    sudo systemctl restart teamcity
-    
