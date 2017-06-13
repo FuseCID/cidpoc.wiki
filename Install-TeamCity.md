@@ -56,7 +56,7 @@ See link:index.html[Building Pull Requests]
 
 #### Install Webhooks Plugin
 
-See link:index.html[GitHub Webhooks]
+See [GitHub Webhooks](TeamCity-Features#github-web-hooks)
 
     wget https://teamcity.jetbrains.com/guestAuth/repository/download/TeamCityPluginsByJetBrains_TeamcityCommitHooks_Build/.lastPinned/teamcity-commit-hooks.zip
     sudo cp teamcity-commit-hooks.zip /usr//local/java/TeamCity/.BuildServer/plugins
