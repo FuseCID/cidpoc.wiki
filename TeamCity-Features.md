@@ -18,8 +18,8 @@
 
 Branch specification
 
-   +:refs/(pull/*)/head
+    +:refs/(pull/*)/head
 
 Build Feature, Automatic Merge, Watch builds in branches:
 
-   +:pull/*
+    +:pull/*
