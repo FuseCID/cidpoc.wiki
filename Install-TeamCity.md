@@ -25,6 +25,18 @@
     sudo ln -s /usr/local/java/apache-maven/bin/mvn /usr/local/bin/mvn
     mvn --version 
 
+#### Install TCL
+    
+    sudo yum remove tcl -y
+    wget http://downloads.activestate.com/ActiveTcl/releases/8.6.4.1/ActiveTcl8.6.4.1.299124-linux-x86_64-threaded.tar.gz
+    tar xzf ActiveTcl8.6.4.1.299124-linux-x86_64-threaded.tar.gz 
+    sudo ActiveTcl8.6.4.1.299124-linux-x86_64-threaded/install.sh
+    sudo ln -s /opt/ActiveTcl-8.6/bin/tclsh /usr/bin
+    sudo ln -s /opt/ActiveTcl-8.6/bin/teacup /usr/bin
+    sudo teacup create
+    sudo teacup link make "/lib/teapot" /usr/bin/tclsh
+    sudo teacup install rest
+
 #### Install TeamCity
 
     wget https://download.jetbrains.com/teamcity/TeamCity-2017.1.2.tar.gz
