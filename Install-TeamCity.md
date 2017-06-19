@@ -44,7 +44,7 @@
 
 #### Setup via Web UI
 
-http://52.214.125.98:8111
+http://teamcity:8111
 
 Continue with installation of various [feature plugins](TeamCity-Features).
 
