@@ -22,9 +22,10 @@ Follow the ActiveTcl install routine, then
 
 #### Install TeamCity
 
+    sudo mkdir /usr/local/java
     wget https://download.jetbrains.com/teamcity/TeamCity-2017.1.2.tar.gz
     sudo tar xzf TeamCity-2017.1.2.tar.gz -C /usr/local/java
-    
+
     sudo adduser teamcity
     sudo chown -R teamcity:teamcity /usr/local/java/TeamCity
 
