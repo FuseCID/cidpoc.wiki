@@ -56,16 +56,6 @@ Continue with installation of various [feature plugins](TeamCity-Features).
 
 ### Optionally
 
-#### Install Oracle JDK
-
-    wget --no-cookies \
-    --no-check-certificate \
-    --header "Cookie: oraclelicense=accept-securebackup-cookie" \
-    http://download.oracle.com/otn-pub/java/jdk/8u131-b11/d54c1d3a095b4ff2b6607d096fa80163/jdk-8u131-linux-x64.rpm
-    
-    sudo rpm -ivh jdk-8u131-linux-x64.rpm
-    java -version
-
 #### Install Maven
 
     wget http://mirror.synyx.de/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.tar.gz
