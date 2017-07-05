@@ -77,6 +77,20 @@ Continue with installation of various [feature plugins](TeamCity-Features).
 
 On another EC2 instance, follow the instructions above up until 'Install Oracle JDK'
 
+    sudo mkdir -p /usr/local/java/TeamCity; cd /usr/local/java/TeamCity
+    wget http://teamcity:8111/update/buildAgent.zip
+    jar -xf buildAgent.zip
+
+    sudo adduser teamcity
+    sudo chown -R teamcity:teamcity /usr/local/java/TeamCity
+
+    sudo -u teamcity bash
+    cd /usr/local/java/TeamCity/conf
+    mv buildAgent.dist.properties buildAgent.properties
+    vi buildAgent.properties
+
+Edit the buildAgent.properties file to specify the TeamCity server URL and the name of the agent. 
+
 ### Optionally
 
 #### Install Maven
