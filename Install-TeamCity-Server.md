@@ -38,8 +38,6 @@ Follow the ActiveTcl install routine, then
 
     sudo adduser teamcity
     sudo chown -R teamcity:teamcity /usr/local/java/TeamCity
-
-Add the RSA key for fuse-cid to /home/teamcity/.ssh
  
 #### Install TeamCity Server Service
 
