@@ -71,7 +71,7 @@ WantedBy=multi-user.target
 
 http://teamcity:8111
 
-Continue with installation of various [feature plugins](TeamCity-Features) and the first [agent](Install-TeamCity-Agent)
+Continue with installation of various [feature plugins](Install-TeamCity-Features) and the first [agent](Install-TeamCity-Agent)
 
 ### Optionally
 
