@@ -41,7 +41,7 @@ Follow the ActiveTcl install routine, then
 
 Add the RSA key for fuse-cid to /home/teamcity/.ssh
  
-#### Install TeamCity Service
+#### Install TeamCity Server Service
 
     sudo vi /usr/lib/systemd/system/teamcity.service
     
