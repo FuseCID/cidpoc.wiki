@@ -71,6 +71,11 @@ http://teamcity:8111
 
 Continue with installation of various [feature plugins](Install-TeamCity-Features) and the first [agent](Install-TeamCity-Agent)
 
+#### Add a GitHub Connection
+
+Goto <<Root Project>> | Connections and add a connection to GitHub.com
+For every project install a webhook from the project's action menu.
+
 ### Optionally
 
 #### Install Maven
