@@ -16,7 +16,7 @@ Follow the [server instructions](Install-TeamCity-Server) up until 'Install Orac
 
 Edit the buildAgent.properties file to specify the TeamCity server URL and the name of the agent. 
 
-#### Install TeamCity Service
+#### Install TeamCity Agent Service
 
     sudo vi /usr/lib/systemd/system/teamcity-agent.service
     
