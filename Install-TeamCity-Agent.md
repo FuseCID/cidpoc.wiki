@@ -16,6 +16,8 @@ Follow the [server instructions](Install-TeamCity-Server) up until 'Install Orac
 
 Edit the buildAgent.properties file to specify the TeamCity server URL and the name of the agent. 
 
+Add the RSA key for fuse-cid to /home/teamcity/.ssh
+
 #### Install TeamCity Agent Service
 
     sudo vi /usr/lib/systemd/system/teamcity-agent.service
