@@ -73,6 +73,10 @@ http://teamcity:8111
 
 Continue with installation of various [feature plugins](TeamCity-Features).
 
+#### Install TeamCity Agent
+
+On another EC2 instance, follow the instructions above up until up until the install of Oracle JDK
+
 ### Optionally
 
 #### Install Maven
