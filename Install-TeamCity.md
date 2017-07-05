@@ -43,9 +43,26 @@ Add the RSA key for fuse-cid to /home/teamcity/.ssh
  
 #### Install TeamCity Service
 
-    sudo wget https://gist.githubusercontent.com/tdiesler/853b241ea7937f79d72b1d9c9addcd5a/raw/9e91cd904618232a0b3750fa48a18c2c9a53ddef/teamcity.service \
-    -O /usr/lib/systemd/system/teamcity.service
+    sudo vi /usr/lib/systemd/system/teamcity.service
     
+```
+[Unit]
+Description=TeamCity Server
+After=network.target
+
+[Service]
+Type=forking
+User=teamcity
+WorkingDirectory=/usr/local/java/TeamCity
+Environment=TEAMCITY_DATA_PATH=/usr/local/java/TeamCity/.BuildServer
+Environment=TEAMCITY_SERVER_OPTS=-Djava.awt.headless=true
+ExecStart=/usr/local/java/TeamCity/bin/teamcity-server.sh start
+ExecStop=/usr/local/java/TeamCity/bin/teamcity-server.sh stop
+TimeoutSec=300
+
+[Install]
+WantedBy=multi-user.target
+```
     sudo systemctl daemon-reload
     sudo systemctl enable teamcity
     sudo systemctl start teamcity
