@@ -30,7 +30,7 @@ Follow the ActiveTcl install routine, then
     sudo rpm -ivh jdk-8u131-linux-x64.rpm
     java -version
 
-#### Install TeamCity
+#### Install the TeamCity Server
 
     sudo mkdir /usr/local/java
     wget https://download.jetbrains.com/teamcity/TeamCity-2017.1.2.tar.gz
@@ -71,51 +71,7 @@ WantedBy=multi-user.target
 
 http://teamcity:8111
 
-Continue with installation of various [feature plugins](TeamCity-Features).
-
-#### Install TeamCity Agent
-
-On another EC2 instance, follow the instructions above up until 'Install Oracle JDK'
-
-    sudo mkdir -p /usr/local/java/TeamCity; cd /usr/local/java/TeamCity
-    wget http://teamcity:8111/update/buildAgent.zip
-    jar -xf buildAgent.zip
-
-    sudo adduser teamcity
-    sudo chown -R teamcity:teamcity /usr/local/java/TeamCity
-
-    sudo -u teamcity bash
-    cd /usr/local/java/TeamCity/conf
-    mv buildAgent.dist.properties buildAgent.properties
-    vi buildAgent.properties
-
-Edit the buildAgent.properties file to specify the TeamCity server URL and the name of the agent. 
-
-#### Install TeamCity Service
-
-    sudo vi /usr/lib/systemd/system/teamcity-agent.service
-    
-```
-[Unit]
-Description=TeamCity Agent
-After=network.target
-
-[Service]
-Type=forking
-User=teamcity
-WorkingDirectory=/usr/local/java/TeamCity
-Environment=TEAMCITY_DATA_PATH=/usr/local/java/TeamCity/.BuildServer
-Environment=TEAMCITY_SERVER_OPTS=-Djava.awt.headless=true
-ExecStart=/usr/local/java/TeamCity/bin/agent.sh start
-ExecStop=/usr/local/java/TeamCity/bin/agent.sh stop
-TimeoutSec=300
-
-[Install]
-WantedBy=multi-user.target
-```
-    sudo systemctl daemon-reload
-    sudo systemctl enable teamcity-agent
-    sudo systemctl start teamcity-agent
+Continue with installation of various [feature plugins](TeamCity-Features) and the first [agent](Install-TeamCity-Agent)
 
 ### Optionally
 
