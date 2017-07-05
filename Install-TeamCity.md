@@ -75,7 +75,7 @@ Continue with installation of various [feature plugins](TeamCity-Features).
 
 #### Install TeamCity Agent
 
-On another EC2 instance, follow the instructions above up until up until the install of Oracle JDK
+On another EC2 instance, follow the instructions above up until 'Install Oracle JDK'
 
 ### Optionally
 
