@@ -42,15 +42,4 @@ WantedBy=multi-user.target
     sudo systemctl enable teamcity-agent
     sudo systemctl start teamcity-agent
 
-### Optionally
-
-#### Install Maven
-
-    wget http://mirror.synyx.de/apache/maven/maven-3/3.5.0/binaries/apache-maven-3.5.0-bin.tar.gz
-    
-    sudo mkdir /usr/local/java
-    sudo tar xzf apache-maven-3.5.0-bin.tar.gz -C /usr/local/java
-    sudo ln -s /usr/local/java/apache-maven-3.5.0 /usr/local/java/apache-maven
-    sudo ln -s /usr/local/java/apache-maven/bin/mvn /usr/local/bin/mvn
-    mvn --version 
-
+Authorize the agent in the Web UI.
