@@ -91,6 +91,32 @@ On another EC2 instance, follow the instructions above up until 'Install Oracle 
 
 Edit the buildAgent.properties file to specify the TeamCity server URL and the name of the agent. 
 
+#### Install TeamCity Service
+
+    sudo vi /usr/lib/systemd/system/teamcity-agent.service
+    
+```
+[Unit]
+Description=TeamCity Agent
+After=network.target
+
+[Service]
+Type=forking
+User=teamcity
+WorkingDirectory=/usr/local/java/TeamCity
+Environment=TEAMCITY_DATA_PATH=/usr/local/java/TeamCity/.BuildServer
+Environment=TEAMCITY_SERVER_OPTS=-Djava.awt.headless=true
+ExecStart=/usr/local/java/TeamCity/bin/agent.sh start
+ExecStop=/usr/local/java/TeamCity/bin/agent.sh stop
+TimeoutSec=300
+
+[Install]
+WantedBy=multi-user.target
+```
+    sudo systemctl daemon-reload
+    sudo systemctl enable teamcity-agent
+    sudo systemctl start teamcity-agent
+
 ### Optionally
 
 #### Install Maven
