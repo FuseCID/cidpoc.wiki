@@ -9,14 +9,21 @@ Follow the [server instructions](Install-TeamCity-Server) up until 'Install Orac
     sudo adduser teamcity
     sudo chown -R teamcity:teamcity /usr/local/java/TeamCity
 
+As the team city user, do the following 
+
     sudo -u teamcity bash
+
+Edit the buildAgent.properties file to specify the TeamCity server URL and the name of the agent. 
+
     cd /usr/local/java/TeamCity/conf
     mv buildAgent.dist.properties buildAgent.properties
     vi buildAgent.properties
 
-Edit the buildAgent.properties file to specify the TeamCity server URL and the name of the agent. 
-
 Add the RSA key for fuse-cid to /home/teamcity/.ssh
+
+    vi ~/.ssh/id_rsa
+    chmod 400 ~/.ssh/id_rsa
+    chmod 700 ~/.ssh
 
 Add a global Git user
 
