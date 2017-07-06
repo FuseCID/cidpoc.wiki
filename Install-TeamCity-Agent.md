@@ -9,7 +9,7 @@ Follow the [server instructions](Install-TeamCity-Server) up until 'Install Orac
     sudo adduser teamcity
     sudo chown -R teamcity:teamcity /usr/local/java/TeamCity
 
-As the team city user, do the following 
+Change to user teamcity 
 
     sudo -u teamcity bash
 
