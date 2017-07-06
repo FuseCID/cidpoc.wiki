@@ -12,13 +12,16 @@ Follow the [server instructions](Install-TeamCity-Server) up until 'Install Orac
 Change to user teamcity 
 
     sudo -u teamcity bash
-    cd /usr/local/java/TeamCity
-    chmod +x bin/*.sh
+
+Make agent shell scripts executable
+
+    chmod +x /usr/local/java/TeamCity/bin/*.sh
 
 Edit the buildAgent.properties file to specify the TeamCity server URL and the name of the agent. 
 
-    mv conf/buildAgent.dist.properties conf/buildAgent.properties
-    vi conf/buildAgent.properties
+    cd /usr/local/java/TeamCity/conf
+    mv buildAgent.dist.properties buildAgent.properties
+    vi buildAgent.properties
 
 Add the RSA key for fuse-cid to /home/teamcity/.ssh
 
