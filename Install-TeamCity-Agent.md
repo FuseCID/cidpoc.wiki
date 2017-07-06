@@ -43,6 +43,7 @@ After=network.target
 Type=forking
 User=teamcity
 WorkingDirectory=/usr/local/java/TeamCity
+Environment=TEAMCITY_AGENT_MEM_OPTS=-Xmx496m
 Environment=TEAMCITY_DATA_PATH=/usr/local/java/TeamCity/.BuildServer
 Environment=TEAMCITY_SERVER_OPTS=-Djava.awt.headless=true
 ExecStart=/usr/local/java/TeamCity/bin/agent.sh start
