@@ -3,8 +3,8 @@
 Follow the [server instructions](Install-TeamCity-Server) up until 'Install Oracle JDK'
 
     sudo mkdir -p /usr/local/java/TeamCity; cd /usr/local/java/TeamCity
-    wget http://teamcity:8111/update/buildAgent.zip
-    jar -xf buildAgent.zip
+    sudo wget http://52.214.125.98:8111/update/buildAgent.zip
+    sudo jar -xf buildAgent.zip
 
     sudo adduser teamcity
     sudo chown -R teamcity:teamcity /usr/local/java/TeamCity
