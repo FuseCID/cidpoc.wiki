@@ -21,7 +21,7 @@ Edit the buildAgent.properties file to specify the TeamCity server URL and the n
 
 Add the RSA key for fuse-cid to /home/teamcity/.ssh
 
-    vi ~/.ssh/id_rsa
+    mkdir ~/.ssh; vi ~/.ssh/id_rsa
     chmod 400 ~/.ssh/id_rsa
     chmod 700 ~/.ssh
 
