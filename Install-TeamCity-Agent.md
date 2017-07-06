@@ -18,7 +18,7 @@ Edit the buildAgent.properties file to specify the TeamCity server URL and the n
 
 Add the RSA key for fuse-cid to /home/teamcity/.ssh
 
-Add a global git user
+Add a global Git user
 
     git config --global user.email "fuse.cid@gmail.com"
     git config --global user.name "Fuse CI/CD"
