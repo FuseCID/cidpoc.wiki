@@ -18,7 +18,7 @@ sudo wget -O /etc/openvpn/client/Amsterdam-AMS2-udp.ovpn https://redhat.service-
 Connect
 
 ```
-sudo openvpn --config Amsterdam-AMS2-udp.ovpn
+sudo openvpn --config /etc/openvpn/client/Amsterdam-AMS2-udp.ovpn
 Tue Jul 18 05:44:27 2017 OpenVPN 2.4.3 x86_64-redhat-linux-gnu [Fedora EPEL patched] [SSL (OpenSSL)] [LZO] [LZ4] [EPOLL] [PKCS11] [MH/PKTINFO] [AEAD] built on Jun 21 2017
 Tue Jul 18 05:44:27 2017 library versions: OpenSSL 1.0.1e-fips 11 Feb 2013, LZO 2.06
 Enter Auth Username: tdiesler
