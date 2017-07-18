@@ -47,7 +47,7 @@ After=network.target
 Type=forking
 User=teamcity
 WorkingDirectory=/usr/local/java/TeamCity
-Environment=TEAMCITY_AGENT_MEM_OPTS=-Xmx4096m
+Environment=TEAMCITY_AGENT_MEM_OPTS=-Xmx7168m
 ExecStart=/usr/local/java/TeamCity/bin/agent.sh start
 ExecStop=/usr/local/java/TeamCity/bin/agent.sh stop
 TimeoutSec=300
